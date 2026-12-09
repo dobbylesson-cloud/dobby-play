@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "created_at": 1796831544,
-      "creator": "不詳",
-      "file": "library/assets/board_b_120501184_0120_1796831538.json",
-      "id": "board_b_120501184_0120_1796831538",
-      "meta": "由 App 上傳",
-      "rating": null,
-      "thumb": "library/art/board_b_120501184_0120_1796831538.png",
-      "title": "Canvas",
-      "type": "board"
-    },
-    {
       "created_at": 1796831506,
       "creator": "不詳",
       "file": "library/assets/board_b_43366495_4695_1796831500.json",
